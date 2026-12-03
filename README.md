@@ -1,7 +1,7 @@
 # AH-64D-Apache TEDAC (v2.0)
 
 ![Alt text](overview.jpg)
-
+![Alt text](TEDAC_1.jpg)
 
 # **CHECK HOW-TO.PDF FOR UPDATES!!** 
 
