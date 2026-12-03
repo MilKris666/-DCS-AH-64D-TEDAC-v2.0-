@@ -36,6 +36,6 @@ DONATE: Feel free to say thanks... https://www.paypal.com/donate/?hosted_button_
 Creative Commons Attribution-NonCommercial 4.0 International Public License
 
 ![Alt text](LHG.jpg)
-[Alt text](RHG.jpg)
-[Alt text](AH-64_Cockpit.jpg)
+![Alt text](RHG.jpg)
+![Alt text](AH-64_Cockpit.jpg)
 
