@@ -3,6 +3,14 @@
 ![Alt text](overview.jpg)
 ![Alt text](TEDAC_1.jpg)
 
+TEDAC Assembly process: https://www.youtube.com/watch?v=FEGQhRf7oR0
+
+Apache in Action: https://www.youtube.com/watch?v=9mLxeqjQ68E&t=122s
+
+DONATE: Feel free to say thanks... https://www.paypal.com/donate/?hosted_button_id=XG6RA9RWPM84Y
+
+
+
 # **CHECK HOW-TO.PDF FOR UPDATES!!** 
 
 This is the successor to my old 7-inch TEDAC. This time I slapped the same 8" panel into the TDU (TEDAC Display Unit) that I’m using for my MPDs. For VR users, an actual LCD screen doesn’t make much sense - that’s why I’ve included a extra STL file for 3D printing
@@ -25,11 +33,6 @@ All files are located in the STLs.zip directory. It also contains the TEDACv2.0-
 The total cost for the version with a screen an the Leo Bodnar Boards is around €230 If you’re using an Arduino and marching through the Valley of Tears wiring everything up with shift registers, you’ll end up saving like €100 in parts and gaining +5 to electrical PTSD.
 
 # **RTFM** -- read the included **How-To.pdf** !!
-
-Assembly process: https://www.youtube.com/watch?v=FEGQhRf7oR0
-
-
-DONATE: Feel free to say thanks... https://www.paypal.com/donate/?hosted_button_id=XG6RA9RWPM84Y
 
 
 **LICENSE:**
