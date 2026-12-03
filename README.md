@@ -1,7 +1,7 @@
 # AH-64D-Apache TEDAC (v2.0)
 
 ![Alt text](overview.jpg)
-![Alt text](TEDAC_1.jpg)
+
 
 TEDAC Assembly process: https://www.youtube.com/watch?v=FEGQhRf7oR0
 
@@ -38,6 +38,7 @@ The total cost for the version with a screen an the Leo Bodnar Boards is around 
 **LICENSE:**
 Creative Commons Attribution-NonCommercial 4.0 International Public License
 
+![Alt text](TEDAC_1.jpg)
 ![Alt text](LHG.jpg)
 ![Alt text](RHG.jpg)
 ![Alt text](AH-64_Cockpit.jpg)
