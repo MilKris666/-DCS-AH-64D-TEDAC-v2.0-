@@ -2,7 +2,7 @@
 
 ![Alt text](overview.jpg)
 
-""My projects have been downloaded thousands of times in the past. Providing the files and creating a guide is very time-consuming. I have decided to offer the 3D files only for a small fee from now on. https://cults3d.com/de/modell-3d/spiel/ah-64d-tedac""
+**My projects have been downloaded thousands of times in the past. Providing the files and creating a guide is very time-consuming. I have decided to offer the 3D files only for a small fee from now on. https://cults3d.com/de/modell-3d/spiel/ah-64d-tedac**
 
 TEDAC Assembly process: https://www.youtube.com/watch?v=FEGQhRf7oR0
 
