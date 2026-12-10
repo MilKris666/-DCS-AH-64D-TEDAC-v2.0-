@@ -1,14 +1,12 @@
 # AH-64D-Apache TEDAC (v2.0)
 
-![Alt text](overview.jpg)
+![Alt text](images/overview.jpg)
 
 **My projects have been downloaded thousands of times in the past. Providing the files and creating a guide is very time-consuming. I have decided to offer the 3D files only for a small fee from now on. https://cults3d.com/de/modell-3d/spiel/ah-64d-tedac**
 
 TEDAC Assembly process: https://www.youtube.com/watch?v=FEGQhRf7oR0
 
 Apache in Action: https://www.youtube.com/watch?v=9mLxeqjQ68E&t=122s
-
-DONATE: Feel free to say thanks... https://www.paypal.com/donate/?hosted_button_id=XG6RA9RWPM84Y
 
 
 
@@ -39,8 +37,8 @@ The total cost for the version with a screen an the Leo Bodnar Boards is around 
 **LICENSE:**
 Creative Commons Attribution-NonCommercial 4.0 International Public License
 
-![Alt text](TEDAC_1.jpg)
-![Alt text](LHG.jpg)
-![Alt text](RHG.jpg)
-![Alt text](AH-64_Cockpit.jpg)
+![Alt text](images/TEDAC_1.jpg)
+![Alt text](images/LHG.jpg)
+![Alt text](images/RHG.jpg)
+![Alt text](images/AH-64_Cockpit.jpg)
 
